@@ -1,0 +1,41 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\57738275812\\Desktop\\GaleriaOnline\\GaleriaOnline.WebApi\\wwwroot\\imagens\\80f8c450-8b19-4cc3-b9e2-bd9d02369d0f.jpg",
+      "PackagePath": "staticwebassets\\imagens\\80f8c450-8b19-4cc3-b9e2-bd9d02369d0f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\57738275812\\Desktop\\GaleriaOnline\\GaleriaOnline.WebApi\\wwwroot\\imagens\\86878523-0072-4472-8dcf-c1ce903d2065.png",
+      "PackagePath": "staticwebassets\\imagens\\86878523-0072-4472-8dcf-c1ce903d2065.png"
+    },
+    {
+      "Id": "C:\\Users\\57738275812\\Desktop\\GaleriaOnline\\GaleriaOnline.WebApi\\wwwroot\\imagens\\b414636e-9b21-46b6-8efa-edceb4c002c6.png",
+      "PackagePath": "staticwebassets\\imagens\\b414636e-9b21-46b6-8efa-edceb4c002c6.png"
+    },
+    {
+      "Id": "C:\\Users\\57738275812\\Desktop\\GaleriaOnline\\GaleriaOnline.WebApi\\wwwroot\\imagens\\dec2ba18-dc42-4391-924a-01e450508a2e.png",
+      "PackagePath": "staticwebassets\\imagens\\dec2ba18-dc42-4391-924a-01e450508a2e.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.GaleriaOnline.WebApi.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.GaleriaOnline.WebApi.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.GaleriaOnline.WebApi.props",
+      "PackagePath": "build\\GaleriaOnline.WebApi.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.GaleriaOnline.WebApi.props",
+      "PackagePath": "buildMultiTargeting\\GaleriaOnline.WebApi.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.GaleriaOnline.WebApi.props",
+      "PackagePath": "buildTransitive\\GaleriaOnline.WebApi.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
